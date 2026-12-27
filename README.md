@@ -1,30 +1,46 @@
-<div align="center">
+# KIGNOP
 
-  <img
-    src="./kignop-profile-banner-1280x400.png"
-    alt="KIGNOP — Build, Explore, Create"
-    width="100%"
-  />
+**Independent Developer · Software Projects · Technology**
 
-  <br><br>
-
-  **Independent Developer · Software Projects · Technology**
-
-  [🇷🇺 Русский](#russian) &nbsp;·&nbsp; [🇬🇧 English](#english)
-
-</div>
+[🇷🇺 Русский](https://github.com/kignop#russian) · [🇬🇧 English](https://github.com/kignop#english)
 
 ---
 
-<a id="russian"></a>
+<a name="russian"></a>
 
 ## 🇷🇺 Русский
 
 Привет! Я **KIGNOP**.
 
-Использую GitHub для разработки собственных программных проектов, экспериментов с технологиями и публикации своих работ.
+Я независимый разработчик. Использую GitHub для создания собственных программных продуктов, исследования технологий и публикации своих проектов.
 
-Мне интересно не только пользоваться программами, но и понимать, как они устроены, проектировать собственные решения и постепенно превращать идеи в работающие продукты.
+Моя цель — не просто использовать существующие программы, а самостоятельно проектировать, разрабатывать и совершенствовать программное обеспечение.
+
+### 🚀 Первый завершённый проект
+
+[**WORLDSTREAM**](https://github.com/kignop/WORLDSTREAM)
+
+**Глобальная платформа для сбора и просмотра новостей со всего мира.**
+
+WORLDSTREAM — программный проект, объединяющий новости из международных и русскоязычных источников в едином интерфейсе.
+
+**Основные возможности:**
+- Сбор новостей из различных информационных источников.
+- Международные и русскоязычные публикации.
+- Единая новостная лента.
+- Поиск и фильтрация публикаций.
+- Категории новостей и выбор стран.
+- Карточки публикаций и встроенный просмотр доступного содержимого.
+- Интерфейс на русском и английском языках.
+- Локальный запуск на Windows.
+
+**Технологии проекта:**
+
+`Python` `FastAPI` `SQLite` `React` `TypeScript` `Vite` `HTML` `CSS` `JavaScript`
+
+**Статус:** первая готовая версия опубликована на GitHub.
+
+🔗 [Открыть репозиторий WORLDSTREAM](https://github.com/kignop/WORLDSTREAM)
 
 ### 🔭 Чем интересуюсь
 
@@ -32,40 +48,69 @@
 - Desktop-приложения для Windows.
 - Браузерные технологии и Chromium.
 - Системное программирование.
-- Производительность и оптимизация.
+- Архитектура и производительность программ.
 - Инструменты для разработчиков.
+- Информационная безопасность.
 
-### 🚀 Текущий проект
+### 🧪 Другие направления разработки
 
-**[HACKHUB VELOCITY](https://github.com/kignop/HACKHUB-VELOCITY)**
+[**HACKHUB VELOCITY**](https://github.com/kignop/HACKHUB-VELOCITY)
 
-Экспериментальный браузер на базе Chromium для Windows. Основной язык разработки — C++; интеграция отдельных компонентов на Rust запланирована.
+Экспериментальный проект собственного браузера на базе Chromium для Windows.
 
-Проект находится на ранней стадии: подготавливается Chromium checkout и предстоит первая сборка неизменённого Chromium. Собственные функции браузера ещё разрабатываются.
+Основное направление разработки — C++, с перспективой интеграции отдельных компонентов на Rust.
 
-### 🧰 Технологии и направления
+Проект находится в стадии разработки и технических экспериментов.
 
-`C++` `Rust` `Chromium` `Windows` `Git` `Python`
+### 🧰 Технологии и инструменты
+
+`Python` `C++` `Rust` `FastAPI` `React` `TypeScript` `SQLite` `Chromium` `Windows` `Git`
 
 ### 💡 Мои цели
 
-Создавать оригинальные проекты, изучать новые технологии, экспериментировать с архитектурой программ и развивать полезные инструменты.
+Создавать оригинальные программные продукты, изучать новые технологии, экспериментировать с архитектурой и постепенно превращать собственные идеи в полноценные проекты.
 
 ### 📂 Проекты
 
-Здесь будут появляться мои разработки, инструменты и технические эксперименты. У каждого проекта будет собственный репозиторий и документация.
+Каждый проект разрабатывается отдельно и имеет собственный GitHub-репозиторий с исходным кодом и документацией.
 
 ---
 
-<a id="english"></a>
+<a name="english"></a>
 
 ## 🇬🇧 English
 
 Hi! I'm **KIGNOP**.
 
-I use GitHub to build independent software projects, explore technologies, experiment with ideas, and share my work.
+I'm an independent developer focused on building original software products, exploring technologies, and publishing my own projects on GitHub.
 
-I'm interested not only in using software, but also in understanding how it works, designing my own solutions, and gradually turning ideas into working products.
+My goal is not only to use existing software, but also to design, develop, and improve software solutions independently.
+
+### 🚀 First Completed Project
+
+[**WORLDSTREAM**](https://github.com/kignop/WORLDSTREAM)
+
+**A global platform for collecting and exploring news from around the world.**
+
+WORLDSTREAM is a software project that brings together international and Russian-language news sources in a unified interface.
+
+**Key Features:**
+- News aggregation from multiple information sources.
+- International and Russian-language publications.
+- Unified news feed.
+- Search and article filtering.
+- News categories and country selection.
+- Article cards and built-in viewing of available content.
+- Russian and English interface.
+- Local deployment on Windows.
+
+**Technologies:**
+
+`Python` `FastAPI` `SQLite` `React` `TypeScript` `Vite` `HTML` `CSS` `JavaScript`
+
+**Status:** First completed version published on GitHub.
+
+🔗 [Explore the WORLDSTREAM repository](https://github.com/kignop/WORLDSTREAM)
 
 ### 🔭 Interests
 
@@ -73,35 +118,32 @@ I'm interested not only in using software, but also in understanding how it work
 - Windows desktop applications.
 - Browser technologies and Chromium.
 - Systems programming.
-- Performance and optimization.
+- Software architecture and performance.
 - Developer tools.
+- Information security.
 
-### 🚀 Current Project
+### 🧪 Other Development Projects
 
-**[HACKHUB VELOCITY](https://github.com/kignop/HACKHUB-VELOCITY)**
+[**HACKHUB VELOCITY**](https://github.com/kignop/HACKHUB-VELOCITY)
 
-An experimental Chromium-based browser for Windows. C++ is the primary development language, with Rust planned for selected components.
+An experimental project focused on developing a custom Chromium-based browser for Windows.
 
-The project is in its early stages. The Chromium checkout is being prepared, and the first unmodified Chromium build is still ahead. Custom browser features are not implemented yet.
+C++ is the primary development language, with potential Rust integration for selected components.
 
-### 🧰 Technologies & Areas of Interest
+The project is currently in development and technical experimentation.
 
-`C++` `Rust` `Chromium` `Windows` `Git` `Python`
+### 🧰 Technologies & Tools
+
+`Python` `C++` `Rust` `FastAPI` `React` `TypeScript` `SQLite` `Chromium` `Windows` `Git`
 
 ### 💡 Goals
 
-Build original projects, explore new technologies, experiment with software architecture, and develop useful tools.
+Build original software products, explore emerging technologies, experiment with software architecture, and turn independent ideas into fully developed projects.
 
 ### 📂 Projects
 
-This profile is where I share my software projects, developer tools, and technical experiments. Each project will have its own repository and documentation.
+Each project is developed independently and has its own GitHub repository containing source code and documentation.
 
 ---
 
-<div align="center">
-
-**BUILD SOMETHING INTERESTING.**
-
-*Thanks for visiting my profile!*
-
-</div>
+**Building ideas into software.**
